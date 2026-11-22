@@ -17,14 +17,14 @@ $bankPortals = [
     "DNCC Bank Portal","CCC Bank Portal","DBBL Holding DNCC", "DBBL Holding CCC","DBBL Holding Due DNCC", "DBBL Holding Due CCC", "DBBL MFS DNCC", "DBBL MFS CCC","DBBL MFS Due DNCC", "DBBL MFS Due CCC",
     "Bkash Holding","Sonali Bank DNCC", "Sonali Bank CCC","Standard Bank","Modhumoti Bank",
     "Trust TAP Holding","Trust TAP TL","Upay MFS","OK Wallet",
-    "DBBL TL Collection DNCC", "DBBL TL Collection CCC","DBBL TL Correction DNCC", "DBBL TL Correction CCC","Bkash TL","Sonali Bank TL DNCC"
+    "DBBL TL Collection DNCC", "DBBL TL Collection CCC","DBBL TL Correction DNCC", "DBBL TL Correction CCC","Bkash TL","Sonali Bank TL DNCC","Nagad Holding", "Nagad TL"
 ];
 
 
-$holdingCols = ['holding no', 'tl no', 'holding no / tl no', 'e-holding', 's/l', 'e-holding no', 'e-holding number', 'bill no', 'account number', 'docnumber', 'document number', 'biller_ref_no','beneficiaryname' ,'reftran/inv no','bill_no'];
-$txnCols     = ['txn id', 'tranno', 'transaction id', 'transactio id', 'bkash transaction id', 'transactionno', 'payment no', 'transaction id (dncc)', 'transaction_id', 'banktranid','transaction number' , 'txn_id'];
-$dateCols    = ['date', 'pay date', 'txn_date', 'trandate', 'date & time', 'territory code', 'payment date', 'transaction date', 'cdate' , 'txn_value_dt'];
-$amountCols  = ['amount', 'paid amount', 'txn_amt', 'total amount', 'reqamount', 'amount bdt', 'totalamt'];
+$holdingCols = ['holding no', 'tl no', 'holding no / tl no', 'e-holding', 's/l', 'e-holding no', 'e-holding number', 'bill no', 'account number', 'docnumber', 'document number', 'biller_ref_no','beneficiaryname' ,'reftran/inv no','bill_no', 'e-holding number', 'license no'];
+$txnCols     = ['txn id', 'tranno', 'transaction id', 'transactio id', 'bkash transaction id', 'transactionno', 'payment no', 'transaction id (dncc)', 'transaction_id', 'banktranid','transaction number' , 'txn_id', 'nagad txn id'];
+$dateCols    = ['date', 'pay date', 'txn_date', 'trandate', 'date & time', 'territory code', 'payment date', 'transaction date', 'cdate' , 'txn_value_dt','nagad txn datetime'];
+$amountCols  = ['amount', 'paid amount', 'txn_amt', 'total amount', 'reqamount', 'amount bdt', 'totalamt', 'credit', 'nagad txn amount'];
 $paymentTypeCols = ['paymenttype', 'payment type'];
 
 if($_SERVER['REQUEST_METHOD'] === 'POST'){
