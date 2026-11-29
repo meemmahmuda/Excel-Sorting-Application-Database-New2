@@ -112,7 +112,3 @@ A PHP and MySQL web application for uploading Excel files, storing their data in
 
 **Meem Mahmuda**
 GitHub: [@meemmahmuda](https://github.com/meemmahmuda)
-
-## License
-
-This project is open for learning and educational purposes. Add a license file if you want to specify terms.
